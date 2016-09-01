@@ -26,6 +26,5 @@
 * [[Day 26 - Thanksgiving]]
 * [[Day 27 - Nov 29]]
 * [[Day 28 - Dec 1]]
-* [[Day 29 - Nov 29]]
-* [[Day 30 - Nov 29]]
-* [[Day 27 - Nov 29]]
+* [[Day 29 - Dec 6]]
+* [[Day 30 - Dec 8]]
