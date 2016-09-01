@@ -1,0 +1,1 @@
+- Went over syllabus and discussed "ADE" Academic Development Environment.
