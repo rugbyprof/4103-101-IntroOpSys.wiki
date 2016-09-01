@@ -2,7 +2,7 @@
 * [[Day 2 - Sep 1]]
 * [[Day 3 - Sep 6]]
 * [[Day 4 - Sep 8]]
-* [[Day 5 + Sep 13]]
+* [[Day 5 - Sep 13]]
 * [[Day 6 - Sep 15]]
 * [[Day 7 - Sep 20]]
 * [[Day 8 - Sep 22]]
