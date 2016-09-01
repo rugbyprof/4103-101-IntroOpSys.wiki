@@ -1,1 +1,6 @@
-- Went over syllabus and discussed "ADE" Academic Development Environment.
+- Went over syllabus and discussed "ADE" [Academic Development Environment](https://github.com/rugbyprof/4103-101-IntroOpSys/blob/master/Assignments/Assignment-01-ADE-Setup.md).
+    - Slack
+    - Gitbash
+    - Python
+    - Visual Studio Code
+    - Github
